@@ -16,7 +16,7 @@
 - **31 short courses** across programming, data, math and science, with XP, hearts, stars and streaks.
 - **Contest:** 12 original problems (levels A to D), automatic judging and a 90-minute virtual contest.
 - **Interview terminal:** 45-minute timer, hints, complexity question and a summary.
-- **Real code execution:** JavaScript in a Web Worker, [Q](https://github.com/qalvinahmad/q-private) compiled to WebAssembly, and Rust compiled on Compiler Explorer.
+- **Real code execution:** JavaScript in a Web Worker, [Q](https://github.com/qalvinahmad/q-private) compiled to WebAssembly, and Python, C++, Java, Go and Rust on Compiler Explorer (submitted code is sent to that service).
 
 Test cases are shipped to the browser, so judging is meant for practice. Progress is stored on the device. Lesson questions are written in Indonesian.
 
@@ -40,4 +40,4 @@ The source code is private.
 
 ![Private repository](assets/source/private-repo.png)
 
-Icons: [Fluent Emoji 3D](https://github.com/microsoft/fluentui-emoji) by Microsoft, MIT licence.
+Icons: [3dicons](https://3dicons.co) by realvjy, CC0.
