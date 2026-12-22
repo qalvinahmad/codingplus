@@ -1,6 +1,6 @@
-<p align="center"><img src="assets/icon.png" width="112" alt="CodeQuest icon"></p>
+<p align="center"><img src="assets/icon.png" width="112" alt="Coding+ icon"></p>
 
-<h1 align="center">CodeQuest (codingcompe)</h1>
+<h1 align="center">Coding+ (codingcompe)</h1>
 
 <p align="center">A gamified place to learn and practise programming: short lessons, contests and mock coding interviews.</p>
 
@@ -12,6 +12,7 @@
 
 ## Features
 
+- **Delete your data:** remove your progress, or your account, from the You tab.
 - **Four tabs:** Home, Topics, Arena and You.
 - **31 short courses** across programming, data, math and science, with XP, hearts, stars and streaks.
 - **Contest:** 12 original problems (levels A to D), automatic judging and a 90-minute virtual contest.
