@@ -1,10 +1,10 @@
 <p align="center"><img src="assets/icon.png" width="112" alt="Coding+ icon"></p>
 
-<h1 align="center">Coding+ (codingcompe)</h1>
+<h1 align="center">Coding+ (codingplus)</h1>
 
 <p align="center">A gamified place to learn and practise programming: short lessons, contests and mock coding interviews.</p>
 
-<p align="center"><a href="https://codingcompe.vercel.app">Live demo</a></p>
+<p align="center"><a href="https://codingplus.vercel.app">Live demo</a></p>
 
 ![Tour](promo.gif)
 
