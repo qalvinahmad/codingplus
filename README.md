@@ -35,6 +35,11 @@ Test cases are shipped to the browser, so judging is meant for practice. Progres
 
 Expo (React Native Web), Expo Router, TypeScript, NativeWind, Supabase and Vercel.
 
+## Documentation
+
+- [Documentation](docs/README.md): features, platforms and how to try it
+- [Changelog](CHANGELOG.md): what changed and when
+
 ## Source
 
 The source code is private.
